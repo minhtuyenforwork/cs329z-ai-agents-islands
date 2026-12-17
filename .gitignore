@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-offline/
+data/cs329z.db
+data/cs329z.db-shm
+data/cs329z.db-wal
+.DS_Store
+*.log

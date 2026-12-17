@@ -1,0 +1,17 @@
+{
+  "name": "CS329Z — Quần đảo Kiến thức AI Agents",
+  "short_name": "CS329Z Agents",
+  "description": "Học và luyện tập kỹ thuật AI Agents theo giáo trình Stanford CS329Z qua 19 bài giảng chuyên sâu, 152 hòn đảo kiến thức và đồ thị liên kết.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
